@@ -1,0 +1,1 @@
+2024-12-15 05:26:31,149 - INFO - Starting training with configuration: TrainingConfig(board_size=10, gamma=0.8, n_trials=500, n_epochs=2, learning_rate=0.001, final_epsilon=0.01, batch_size=32, save_interval=50, log_interval=5, mcts_config={'c_puct': 5.0, 'n_playout': 400, 'n_threads': 2, 'is_selfplay': 0, 'dirichlet_alpha': 0.3, 'dirichlet_epsilon': 0.25})

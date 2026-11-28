@@ -1,0 +1,16 @@
+2024-12-15 20:17:35,827 - INFO - Starting training with configuration: TrainingConfig(board_size=10, gamma=0.8, n_trials=500, n_epochs=2, learning_rate=0.01, final_epsilon=0.01, batch_size=32, save_interval=50, log_interval=5, policy_lr=0.001, value_lr=0.001, mcts_config={'c_puct': 5.0, 'n_playout': 400, 'n_threads': 2, 'is_selfplay': 0, 'dirichlet_alpha': 0.3, 'dirichlet_epsilon': 0.25})
+2024-12-15 20:18:18,818 - ERROR - Error during training: unsupported operand type(s) for -: 'float' and 'NoneType'
+Traceback (most recent call last):
+  File "/home/shliu/Desktop/gomoku/train.py", line 201, in train
+    policy_nets[player].train(states, policy_targets,
+  File "/home/shliu/Desktop/gomoku/neuralnetworks_A4.py", line 129, in train
+    X, T = self._standardize(X, T)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shliu/Desktop/gomoku/neuralnetworks_A4.py", line 88, in _standardize
+    T = (T - self.T_means) / self.T_stds
+         ~~^~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for -: 'float' and 'NoneType'
+2024-12-15 20:18:18,822 - INFO - Saved checkpoint to checkpoints/policy_net_X_trial_final_20241215_2018.npz
+2024-12-15 20:18:18,827 - INFO - Saved checkpoint to checkpoints/policy_net_O_trial_final_20241215_2018.npz
+2024-12-15 20:18:18,831 - INFO - Saved checkpoint to checkpoints/value_net_X_trial_final_20241215_2018.npz
+2024-12-15 20:18:18,834 - INFO - Saved checkpoint to checkpoints/value_net_O_trial_final_20241215_2018.npz

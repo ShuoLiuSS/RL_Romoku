@@ -1,0 +1,11 @@
+2024-12-15 20:21:26,730 - INFO - Starting training with configuration: TrainingConfig(board_size=10, gamma=0.8, n_trials=500, n_epochs=2, learning_rate=0.01, final_epsilon=0.01, batch_size=32, save_interval=50, log_interval=5, policy_lr=0.001, value_lr=0.001, mcts_config={'c_puct': 5.0, 'n_playout': 400, 'n_threads': 2, 'is_selfplay': 0, 'dirichlet_alpha': 0.3, 'dirichlet_epsilon': 0.25})
+2024-12-15 20:21:49,801 - ERROR - Error during training: 'R'
+Traceback (most recent call last):
+  File "/home/shliu/Desktop/gomoku/train.py", line 217, in train
+    n_moves = len(samples['R'])
+                  ~~~~~~~^^^^^
+KeyError: 'R'
+2024-12-15 20:21:49,812 - INFO - Saved checkpoint to checkpoints/policy_net_X_trial_final_20241215_2021.npz
+2024-12-15 20:21:49,815 - INFO - Saved checkpoint to checkpoints/policy_net_O_trial_final_20241215_2021.npz
+2024-12-15 20:21:49,816 - INFO - Saved checkpoint to checkpoints/value_net_X_trial_final_20241215_2021.npz
+2024-12-15 20:21:49,817 - INFO - Saved checkpoint to checkpoints/value_net_O_trial_final_20241215_2021.npz

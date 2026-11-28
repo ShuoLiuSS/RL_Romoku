@@ -1,0 +1,13 @@
+2024-12-15 20:28:08,787 - INFO - Starting training with configuration: TrainingConfig(board_size=10, gamma=0.8, n_trials=500, n_epochs=2, learning_rate=0.01, final_epsilon=0.01, batch_size=32, save_interval=50, log_interval=5, policy_lr=0.001, value_lr=0.001, mcts_config={'c_puct': 5.0, 'n_playout': 400, 'n_threads': 2, 'is_selfplay': 0, 'dirichlet_alpha': 0.3, 'dirichlet_epsilon': 0.25})
+2024-12-15 20:28:25,551 - INFO - Trial 0: Win Rate = 0.00
+2024-12-15 20:29:44,128 - INFO - Trial 5: Win Rate = 0.00
+2024-12-15 20:32:43,827 - INFO - Trial 10: Win Rate = 0.00
+2024-12-15 20:35:38,225 - INFO - Trial 15: Win Rate = 0.00
+2024-12-15 20:40:13,671 - INFO - Trial 20: Win Rate = 0.00
+2024-12-15 20:43:39,270 - INFO - Trial 25: Win Rate = 0.00
+2024-12-15 20:46:17,499 - INFO - Trial 30: Win Rate = 0.00
+2024-12-15 20:46:52,811 - INFO - Training interrupted by user
+2024-12-15 20:46:52,990 - INFO - Saved checkpoint to checkpoints/policy_net_X_trial_final_20241215_2046.npz
+2024-12-15 20:46:53,080 - INFO - Saved checkpoint to checkpoints/policy_net_O_trial_final_20241215_2046.npz
+2024-12-15 20:46:53,165 - INFO - Saved checkpoint to checkpoints/value_net_X_trial_final_20241215_2046.npz
+2024-12-15 20:46:53,249 - INFO - Saved checkpoint to checkpoints/value_net_O_trial_final_20241215_2046.npz

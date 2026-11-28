@@ -1,0 +1,10 @@
+2024-12-15 20:01:02,325 - INFO - Starting training with configuration: TrainingConfig(board_size=10, gamma=0.8, n_trials=500, n_epochs=2, learning_rate=0.01, final_epsilon=0.01, batch_size=32, save_interval=50, log_interval=5, policy_lr=0.001, value_lr=0.001, mcts_config={'c_puct': 5.0, 'n_playout': 400, 'n_threads': 2, 'is_selfplay': 0, 'dirichlet_alpha': 0.3, 'dirichlet_epsilon': 0.25})
+2024-12-15 20:01:03,236 - ERROR - Error during training: name 'has_winner' is not defined
+Traceback (most recent call last):
+  File "/home/shliu/Desktop/gomoku/train.py", line 190, in train
+    samples = make_samples(type_player_x, player_x, policy_nets, value_nets,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shliu/Desktop/gomoku/utils.py", line 144, in make_samples
+    if has_winner(s_next) or draw(s_next):
+       ^^^^^^^^^^
+NameError: name 'has_winner' is not defined

@@ -1,0 +1,3 @@
+2024-12-15 20:54:23,950 - INFO - Starting training with configuration: TrainingConfig(board_size=10, gamma=0.8, n_trials=500, n_epochs=2, learning_rate=0.01, final_epsilon=0.01, batch_size=32, save_interval=50, log_interval=5, policy_lr=0.001, value_lr=0.001, mcts_config={'c_puct': 5.0, 'n_playout': 400, 'n_threads': 2, 'is_selfplay': 0, 'dirichlet_alpha': 0.3, 'dirichlet_epsilon': 0.25})
+2024-12-15 20:54:42,104 - INFO - Trial 0: Win Rate = 0.00
+2024-12-15 20:56:39,925 - INFO - Trial 5: Win Rate = 0.00
